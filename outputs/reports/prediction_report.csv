@@ -1,0 +1,9 @@
+Field,Value
+crop_health,Diseased
+health_probabilities,"{'At Risk': 0.0, 'Diseased': 1.0, 'Healthy': 0.0, 'Need Immediate Attention': 0.0}"
+health_explanation,Low soil moisture indicates irrigation stress.; High temperature can increase crop heat stress.; Insufficient rainfall may reduce water availability.; Low nitrogen can limit vegetative growth.
+nearest_farms,"{'farm_id': 'Farm #3', 'similarity': 8.82, 'health': 'Need Immediate Attention', 'yield_value': 4104.7, 'crop_type': 'Potato'}; {'farm_id': 'Farm #51', 'similarity': 6.08, 'health': 'Diseased', 'yield_value': 3150.4, 'crop_type': 'Rice'}; {'farm_id': 'Farm #54', 'similarity': 0.56, 'health': 'Diseased', 'yield_value': 3987.6, 'crop_type': 'Potato'}; {'farm_id': 'Farm #52', 'similarity': 0.01, 'health': 'Healthy', 'yield_value': 4244.1, 'crop_type': 'Rice'}; {'farm_id': 'Farm #94', 'similarity': 0.0, 'health': 'At Risk', 'yield_value': 4608.7, 'crop_type': 'Potato'}"
+productivity_cluster,Low Productivity Cluster
+predicted_yield,2258.83
+yield_confidence,79.92
+recommendations,Schedule an immediate crop inspection and isolate visibly affected plants.; Increase irrigation by 15-25% and recheck soil moisture within 24 hours.; Plan supplemental irrigation because rainfall is below the seasonal support range.; Apply nitrogen fertilizer according to crop stage and soil test guidance.; Improve potassium availability to support water regulation and disease tolerance.; Compare practices against higher-yield neighbor farms before the next input cycle.; Review practices from Farm #3; it shows a stronger similar-profile yield.

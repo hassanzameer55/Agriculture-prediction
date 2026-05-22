@@ -1,0 +1,121 @@
+Farm ID,Temperature,Humidity,Rainfall,Soil Moisture,Soil Type,Nitrogen,Phosphorus,Potassium,pH Level,Sunlight Hours,Crop Type,Disease Status,Yield,Crop Health
+Farm #1,32.0,63.3,77.5,76.4,Loam,54.5,39.7,67.0,7.3,6.8,Potato,None,6655.4,Healthy
+Farm #2,28.1,59.4,67.8,21.4,Clay,32.1,36.4,35.8,7.0,6.3,Maize,None,3112.1,At Risk
+Farm #3,35.9,62.3,63.6,29.2,Loam,49.8,43.1,34.2,7.04,6.7,Potato,Rust,4104.7,Need Immediate Attention
+Farm #4,27.6,87.2,61.7,35.1,Black,70.3,29.8,50.5,5.53,5.8,Wheat,None,4237.1,Healthy
+Farm #5,33.0,67.1,59.2,47.2,Loam,35.8,34.8,42.5,7.49,7.8,Wheat,None,3560.5,At Risk
+Farm #6,31.3,60.4,45.8,61.8,Black,73.5,51.3,37.9,6.6,7.8,Sugarcane,None,7197.3,Healthy
+Farm #7,28.1,62.8,35.4,32.9,Black,70.2,55.6,47.1,7.45,7.8,Rice,None,4533.3,Healthy
+Farm #8,31.4,83.5,61.1,77.0,Black,20.0,50.2,49.0,6.61,7.5,Cotton,None,3087.8,At Risk
+Farm #9,29.1,69.3,97.5,43.7,Clay,45.9,37.0,59.0,7.01,6.8,Wheat,Rust,3279.5,Diseased
+Farm #10,30.4,76.6,45.2,46.8,Clay,52.1,27.4,51.6,6.97,7.4,Maize,None,4056.3,Healthy
+Farm #11,24.3,60.0,53.8,39.2,Loam,55.6,46.0,70.6,6.91,7.7,Maize,None,4451.6,Healthy
+Farm #12,22.3,64.7,63.4,90.0,Sandy,55.1,45.0,47.6,6.04,8.8,Wheat,Fungal Spot,3380.6,Diseased
+Farm #13,33.2,54.1,95.7,29.6,Loam,66.8,63.9,36.1,6.43,7.5,Maize,Rust,3260.8,Diseased
+Farm #14,23.8,65.8,36.5,59.6,Silt,44.2,57.5,38.6,6.59,8.4,Wheat,None,3606.2,At Risk
+Farm #15,30.9,80.7,23.4,55.0,Black,61.9,49.8,33.2,5.94,8.0,Maize,Fungal Spot,3671.6,Diseased
+Farm #16,31.0,69.2,45.7,55.7,Clay,62.4,34.9,70.4,7.11,6.0,Sugarcane,Rust,6342.0,Diseased
+Farm #17,26.1,74.4,89.8,38.9,Clay,72.5,46.1,57.9,8.03,7.1,Potato,Blight,5020.6,Diseased
+Farm #18,26.4,55.2,60.1,57.5,Loam,62.2,50.3,48.2,7.74,7.1,Rice,None,5604.0,Healthy
+Farm #19,32.5,54.7,36.3,59.7,Sandy,54.6,49.1,53.7,6.75,6.4,Cotton,None,2763.5,Healthy
+Farm #20,28.2,75.3,67.1,32.1,Clay,60.6,45.9,37.4,6.9,7.5,Maize,Rust,3214.9,Diseased
+Farm #21,31.4,71.7,88.0,68.9,Clay,37.3,32.6,54.2,7.13,8.0,Sugarcane,None,7347.4,At Risk
+Farm #22,32.3,78.6,84.9,62.4,Clay,53.3,49.6,38.7,6.65,6.8,Rice,None,4685.4,Healthy
+Farm #23,39.3,42.6,78.5,26.2,Black,50.9,52.9,48.8,6.1,6.5,Maize,None,3891.4,At Risk
+Farm #24,27.1,67.6,63.1,41.6,Loam,90.2,48.3,23.7,6.92,6.6,Maize,None,4891.0,At Risk
+Farm #25,26.8,63.6,74.1,65.9,Sandy,40.0,38.7,42.3,6.38,9.5,Wheat,None,3945.5,At Risk
+Farm #26,25.0,76.0,112.9,68.5,Clay,35.2,37.2,63.2,6.34,7.9,Wheat,Fungal Spot,3333.2,Diseased
+Farm #27,26.3,64.3,12.0,35.6,Sandy,54.2,29.5,67.6,5.87,6.9,Potato,None,5068.3,At Risk
+Farm #28,35.8,47.8,89.9,52.2,Silt,43.3,46.6,50.4,6.41,7.5,Cotton,Fungal Spot,2135.3,Diseased
+Farm #29,30.5,72.9,100.1,32.2,Sandy,90.0,22.5,46.2,7.18,7.7,Rice,None,4568.5,Healthy
+Farm #30,29.2,59.1,47.9,65.6,Black,63.4,35.1,58.8,7.0,8.4,Potato,None,6435.9,Healthy
+Farm #31,26.7,58.3,79.9,61.8,Black,57.7,43.2,63.3,6.42,8.1,Potato,None,6219.5,Healthy
+Farm #32,29.1,78.2,81.8,65.0,Silt,77.6,42.2,56.2,6.6,7.8,Sugarcane,None,7372.0,Healthy
+Farm #33,30.4,72.1,42.4,85.5,Black,42.9,29.9,61.9,7.31,8.1,Rice,None,5479.8,At Risk
+Farm #34,30.0,54.2,63.8,41.2,Loam,72.6,40.5,38.1,6.59,7.9,Wheat,None,4255.9,Healthy
+Farm #35,26.7,67.9,67.9,43.9,Silt,50.9,44.3,30.6,5.89,6.5,Rice,None,4377.3,At Risk
+Farm #36,31.2,82.7,82.6,49.4,Silt,57.7,32.0,47.8,6.61,7.8,Cotton,None,3254.8,Healthy
+Farm #37,32.1,83.4,59.4,58.4,Black,68.4,38.0,50.7,6.81,7.5,Cotton,None,3578.3,Healthy
+Farm #38,30.1,71.0,96.8,67.3,Loam,90.3,34.3,58.5,6.92,10.0,Sugarcane,Rust,7135.8,Diseased
+Farm #39,26.6,57.8,12.0,43.6,Black,46.6,43.5,52.1,8.02,8.5,Potato,Blight,4516.8,Diseased
+Farm #40,26.4,70.9,30.3,81.3,Sandy,75.7,37.3,27.4,7.68,7.3,Wheat,None,4525.5,At Risk
+Farm #41,23.6,57.8,62.1,52.8,Loam,51.2,48.2,35.2,6.71,7.5,Cotton,Wilt,2646.8,Diseased
+Farm #42,32.8,51.5,25.2,72.4,Clay,63.0,34.5,66.6,6.88,8.8,Sugarcane,None,6852.4,At Risk
+Farm #43,38.2,86.1,56.0,67.5,Sandy,67.7,55.7,36.4,7.25,8.7,Wheat,Fungal Spot,2562.3,Diseased
+Farm #44,25.3,40.5,55.5,63.5,Clay,80.5,42.7,67.5,5.9,5.4,Sugarcane,None,7030.1,Healthy
+Farm #45,31.5,64.6,12.4,50.6,Black,38.4,48.7,52.4,6.19,6.8,Rice,Wilt,3254.1,Diseased
+Farm #46,29.7,76.5,38.3,60.1,Black,50.0,34.1,46.7,6.13,6.7,Wheat,None,4077.6,Healthy
+Farm #47,37.9,65.4,45.2,55.4,Loam,56.3,39.8,55.4,7.29,6.8,Wheat,Fungal Spot,3265.7,Diseased
+Farm #48,28.9,37.4,25.6,73.9,Loam,82.7,39.5,54.9,7.0,10.5,Rice,None,5898.2,At Risk
+Farm #49,29.5,53.5,23.4,55.3,Loam,46.7,27.8,40.2,6.1,9.4,Sugarcane,None,6809.4,At Risk
+Farm #50,30.0,82.8,63.9,38.2,Loam,80.8,47.4,35.6,6.68,6.3,Cotton,Wilt,2346.5,Diseased
+Farm #51,33.7,87.9,28.4,61.0,Clay,48.2,37.1,40.9,6.24,7.5,Rice,Rust,3150.4,Diseased
+Farm #52,31.1,64.4,56.3,37.5,Sandy,49.3,49.6,54.0,6.16,7.5,Rice,None,4244.1,Healthy
+Farm #53,23.3,71.5,46.1,61.1,Silt,46.6,24.0,28.5,6.83,7.7,Sugarcane,Wilt,5157.8,Diseased
+Farm #54,32.6,45.1,60.4,32.6,Clay,48.2,42.5,37.7,6.55,8.6,Potato,Rust,3987.6,Diseased
+Farm #55,33.3,51.4,74.7,75.1,Sandy,20.9,34.0,54.9,6.67,7.8,Potato,None,5296.2,At Risk
+Farm #56,30.3,63.1,90.0,56.1,Silt,63.1,37.9,42.1,6.52,7.9,Sugarcane,None,6840.5,Healthy
+Farm #57,31.2,89.9,82.9,46.8,Loam,76.0,37.9,23.5,6.14,5.2,Rice,None,4948.3,At Risk
+Farm #58,30.1,85.1,69.8,48.5,Black,70.4,19.9,50.8,7.3,5.6,Sugarcane,None,7197.5,Healthy
+Farm #59,31.4,60.0,77.2,88.3,Loam,60.7,44.5,42.5,6.25,8.4,Rice,None,5526.4,Healthy
+Farm #60,30.3,59.3,73.5,57.3,Loam,73.6,36.9,44.8,6.16,6.9,Potato,None,6407.9,Healthy
+Farm #61,33.0,53.9,82.9,73.7,Sandy,64.2,60.8,38.7,5.99,5.3,Wheat,None,4527.7,Healthy
+Farm #62,32.6,64.3,68.7,34.0,Sandy,94.7,43.3,49.3,7.27,8.0,Rice,Rust,3956.4,Diseased
+Farm #63,26.8,70.7,107.2,73.5,Clay,81.9,36.9,36.1,6.72,7.5,Sugarcane,Rust,6419.9,Diseased
+Farm #64,23.2,83.4,58.2,45.2,Silt,42.8,25.5,57.9,6.85,5.9,Sugarcane,None,6033.3,At Risk
+Farm #65,28.7,85.0,55.8,27.9,Silt,54.3,39.3,18.0,6.76,7.1,Cotton,None,2832.0,At Risk
+Farm #66,37.4,78.5,55.5,34.3,Silt,96.6,42.6,48.2,6.78,7.6,Wheat,None,4046.0,At Risk
+Farm #67,27.7,58.4,61.2,43.3,Silt,47.3,43.1,44.9,7.78,4.2,Cotton,Fungal Spot,2779.2,Diseased
+Farm #68,35.0,40.1,53.8,46.1,Loam,36.9,34.2,34.7,7.94,8.5,Potato,None,5533.2,At Risk
+Farm #69,32.9,51.5,49.4,59.8,Sandy,39.7,49.1,45.1,6.56,8.3,Potato,Blight,4730.1,Diseased
+Farm #70,28.6,78.9,36.1,61.9,Clay,66.9,38.9,51.9,5.99,8.5,Rice,None,4837.4,Healthy
+Farm #71,27.9,77.6,45.1,29.5,Clay,34.7,48.1,32.6,7.94,4.9,Cotton,None,2626.5,At Risk
+Farm #72,30.8,63.8,48.9,58.4,Silt,57.4,53.0,49.4,6.9,7.0,Maize,None,4546.3,Healthy
+Farm #73,31.2,44.5,29.6,63.9,Silt,60.6,40.2,48.2,7.03,6.8,Wheat,Blight,3140.5,Diseased
+Farm #74,30.8,53.3,71.8,24.8,Loam,73.4,46.7,51.1,7.44,9.4,Wheat,Rust,3354.6,Diseased
+Farm #75,22.6,49.6,47.0,52.4,Loam,65.8,34.7,50.2,6.31,6.7,Wheat,Fungal Spot,3328.2,Diseased
+Farm #76,26.3,48.8,38.6,68.9,Silt,43.8,68.3,53.9,6.92,6.4,Rice,None,4951.9,At Risk
+Farm #77,27.7,66.5,123.4,50.5,Silt,75.2,35.0,47.6,7.95,6.6,Rice,Fungal Spot,4958.6,Diseased
+Farm #78,32.8,58.3,77.2,67.6,Loam,67.3,26.3,39.3,6.64,7.3,Cotton,Wilt,3300.0,Diseased
+Farm #79,30.7,49.0,71.1,61.8,Sandy,66.4,52.8,58.0,7.1,7.3,Cotton,None,3177.6,Healthy
+Farm #80,31.7,67.5,68.5,31.6,Black,41.8,52.5,47.5,7.24,7.4,Potato,Rust,4374.2,Diseased
+Farm #81,33.8,58.8,64.3,44.6,Clay,51.5,38.9,50.7,6.49,8.9,Rice,None,4116.5,Healthy
+Farm #82,29.3,59.7,96.7,55.1,Black,73.5,27.1,51.2,7.38,7.5,Wheat,Blight,4474.9,Diseased
+Farm #83,27.9,81.9,117.2,46.2,Sandy,51.3,56.5,67.0,6.46,6.9,Potato,None,5630.4,Healthy
+Farm #84,24.6,54.0,37.9,39.7,Silt,57.5,44.3,66.6,6.15,8.6,Sugarcane,None,6367.2,Healthy
+Farm #85,29.8,73.1,35.1,58.1,Clay,60.5,46.9,51.5,8.4,6.6,Sugarcane,None,6499.5,Healthy
+Farm #86,27.5,58.3,46.7,71.0,Loam,79.3,36.3,38.0,7.11,6.7,Sugarcane,Fungal Spot,6984.6,Diseased
+Farm #87,30.8,46.8,99.1,80.7,Loam,48.8,38.1,51.4,7.02,8.2,Sugarcane,Rust,7144.8,Diseased
+Farm #88,29.3,55.4,28.9,40.3,Loam,57.5,59.9,41.8,6.95,7.4,Cotton,Wilt,2445.2,Diseased
+Farm #89,40.1,58.6,50.3,68.7,Black,68.2,60.5,55.0,6.57,8.1,Rice,None,5161.8,Healthy
+Farm #90,33.3,71.1,87.6,70.7,Loam,78.7,48.5,46.0,6.9,8.8,Sugarcane,None,7340.5,Healthy
+Farm #91,31.5,60.3,62.7,72.5,Black,60.9,42.5,31.7,7.29,8.2,Sugarcane,None,7449.5,At Risk
+Farm #92,28.8,67.6,68.0,77.2,Clay,56.6,44.8,55.3,6.92,6.9,Maize,Rust,4139.3,Diseased
+Farm #93,34.3,52.7,65.2,40.8,Sandy,75.9,26.8,41.3,7.05,9.3,Rice,None,4301.9,Healthy
+Farm #94,27.8,87.6,27.2,16.8,Sandy,64.6,37.0,35.7,7.26,7.7,Potato,None,4608.7,At Risk
+Farm #95,24.9,75.5,77.6,50.4,Loam,85.7,31.3,29.7,6.35,7.3,Wheat,None,4594.9,At Risk
+Farm #96,29.0,69.2,32.0,75.1,Loam,56.8,53.2,52.1,7.1,8.1,Sugarcane,None,7369.6,At Risk
+Farm #97,32.6,80.9,66.7,63.3,Black,56.7,56.4,39.9,7.97,7.4,Rice,None,4717.8,Healthy
+Farm #98,30.5,56.8,82.2,41.6,Loam,51.3,23.1,42.6,5.22,5.5,Maize,Fungal Spot,3785.2,Diseased
+Farm #99,33.1,70.1,38.8,51.2,Clay,57.9,30.4,66.0,7.37,7.1,Maize,None,4234.1,Healthy
+Farm #100,30.8,40.5,56.1,41.1,Sandy,43.0,39.2,69.6,7.22,6.7,Sugarcane,None,6231.5,At Risk
+Farm #101,35.6,76.1,63.4,41.6,Black,68.5,45.9,58.7,7.21,8.7,Potato,None,5653.0,Healthy
+Farm #102,35.3,67.4,111.8,41.0,Sandy,84.0,44.0,40.2,6.49,7.0,Sugarcane,Wilt,5978.5,Diseased
+Farm #103,32.1,58.1,61.4,86.3,Sandy,83.9,46.4,48.5,6.88,8.1,Rice,None,5187.4,Healthy
+Farm #104,29.0,45.0,71.6,62.4,Black,50.8,57.7,33.3,5.85,7.7,Wheat,None,4588.9,At Risk
+Farm #105,36.7,59.5,87.9,51.4,Black,55.4,50.8,55.8,5.78,9.2,Maize,None,4732.4,Healthy
+Farm #106,27.5,69.7,73.9,56.2,Clay,49.7,35.3,47.7,7.56,8.1,Maize,Rust,3529.2,Diseased
+Farm #107,33.1,30.8,89.6,24.2,Silt,52.6,30.8,32.5,7.55,6.8,Sugarcane,None,6072.0,At Risk
+Farm #108,29.8,70.7,63.8,31.5,Loam,72.9,37.1,29.3,6.52,9.2,Wheat,Rust,3544.7,Diseased
+Farm #109,28.6,60.8,54.3,85.2,Loam,63.7,46.3,60.4,6.96,7.1,Wheat,None,5164.0,Healthy
+Farm #110,29.7,64.6,79.5,52.8,Sandy,69.0,41.2,48.9,5.5,8.5,Rice,None,4813.6,Healthy
+Farm #111,34.0,30.2,112.1,49.8,Black,74.6,31.6,55.4,6.12,6.7,Cotton,Rust,3132.3,Diseased
+Farm #112,29.2,67.6,82.9,59.9,Loam,60.3,45.6,76.8,6.76,7.6,Wheat,None,5142.8,Healthy
+Farm #113,34.4,79.2,77.3,33.7,Clay,82.5,30.5,51.6,6.31,7.3,Potato,None,5577.5,At Risk
+Farm #114,31.3,70.1,100.7,59.3,Black,54.3,51.6,62.3,6.0,8.1,Maize,None,5068.1,Healthy
+Farm #115,28.8,81.5,58.4,54.0,Clay,55.4,42.2,34.8,5.86,9.3,Cotton,None,2987.3,At Risk
+Farm #116,26.0,39.2,46.7,30.8,Loam,82.6,52.1,39.7,8.26,8.6,Maize,Fungal Spot,3737.1,Diseased
+Farm #117,20.0,92.5,28.7,25.7,Clay,73.3,66.4,64.6,7.17,8.1,Potato,Rust,4354.7,Diseased
+Farm #118,33.0,68.4,64.5,51.0,Silt,46.7,39.2,27.7,6.74,6.2,Sugarcane,Wilt,5474.1,Diseased
+Farm #119,30.7,81.7,84.0,26.9,Clay,43.2,51.4,36.2,6.65,8.1,Rice,Wilt,3138.7,Diseased
+Farm #120,30.4,49.0,47.6,57.1,Loam,34.1,46.4,47.8,7.16,7.7,Cotton,None,3584.6,At Risk
